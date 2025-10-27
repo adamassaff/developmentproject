@@ -1,0 +1,198 @@
+
+/* ---------- COLORS ---------- */
+:root {
+  --bg: #fffaf0;
+  --header: #2d2a26;
+  --text: #1a1a1a;
+  --accent: #facc15;
+}
+
+/* ---------- BASE ---------- */
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding-bottom: 60px;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ---------- HEADER ---------- */
+header.site-header {
+  background: var(--header);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  border-bottom: 2px solid var(--accent);
+  position: relative;
+}
+
+.logo-wrap {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 160px;
+}
+
+.logo-wrap img {
+  height: 100%;
+}
+
+.tagline {
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* ---------- NAVIGATION ---------- */
+nav {
+  background: var(--header);
+  padding: 8px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a.active,
+nav a:hover {
+  color: var(--accent);
+}
+
+/* ---------- MAIN ---------- */
+main {
+  padding: 40px 15px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+/* ---------- HOME PAGE ---------- */
+.home-bg {
+  background: url("images/index-bg.jpg") center/cover no-repeat fixed;
+}
+
+.home-bg section {
+  background: rgba(255, 255, 255, 0.7);
+  margin: 20px auto;
+  padding: 15px;
+  width: 85%;
+}
+
+/* ---------- DESTINATIONS ---------- */
+.dest-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  gap: 15px;
+}
+
+.dest-card {
+  background: var(--bg);
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.dest-img {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+
+.dest-body {
+  padding: 10px 15px;
+}
+
+/* ---------- TRANSPORTATION ---------- */
+.tip-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.chip {
+  background: #f7e9a0;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.trans-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  gap: 15px;
+}
+
+.tcard {
+  background: var(--bg);
+  border: 1px solid #ccc;
+  text-align: left;
+  padding: 15px;
+}
+
+.ticon {
+  display: inline-block;
+  background: var(--header);
+  color: var(--accent);
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-right: 8px;
+}
+
+.info-note {
+  background: #fdf5dc;
+  border-left: 4px solid var(--accent);
+  padding: 14px 18px;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 1000px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+
+/* ---------- CONTACT FORM ---------- */
+.form-container {
+  width: 80%;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: var(--header);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 2px solid var(--accent);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 14px;
+}

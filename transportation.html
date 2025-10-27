@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transportation | Dubai Mini Travel Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/logo.png" />
+</head>
+<body id="Transportation">
+
+  <!-- Attribute: NavigationBar# -->
+  <header class="site-header">
+    <a href="index.html" class="logo-wrap"><img src="images/logo.png" alt="Logo" /></a>
+    <p class="tagline">Explore the City of Gold</p>
+  </header>
+  <nav id="NavigationBar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a class="active" href="transportation.html">Transportation</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Attributes: TransportType#, TransportSummary# -->
+  <main>
+    <section><h2>Getting Around Dubai</h2>
+      <p>Dubai is easy to navigate with a modern metro, clean trams, and widely available taxis.</p>
+    </section>
+
+    <div class="tip-chips">
+      <span class="chip">Get a Nol Card</span>
+      <span class="chip">Use the RTA App</span>
+      <span class="chip">Tap in & out</span>
+      <span class="chip">Women/Children cabins</span>
+      <span class="chip">Off-peak = quieter</span>
+    </div>
+
+    <div class="trans-grid" id="TransportTypes">
+      <article class="tcard" data-TransportType="Metro">
+        <div class="thead"><div class="ticon">🚆</div><h3>Dubai Metro</h3></div>
+        <p id="TransportSummary">Fast, air-conditioned, and connects key areas (Airport ↔ Downtown ↔ Marina).</p>
+        <ul class="bullets">
+          <li>Buy/reload a Nol card at stations.</li>
+          <li>Silver class is standard; Gold is premium.</li>
+          <li>Check last train times for late nights.</li>
+        </ul>
+      </article>
+
+      <article class="tcard" data-TransportType="Tram">
+        <div class="thead"><div class="ticon">🚊</div><h3>Dubai Tram</h3></div>
+        <p id="TransportSummary">Links Marina/JBR; Palm Monorail runs along the Palm to Atlantis.</p>
+        <ul class="bullets">
+          <li>Tap your Nol card on the tram gates.</li>
+          <li>Tram tickets are sold at the station (separate system).</li>
+          <li>Great for beach days and sunset views.</li>
+        </ul>
+      </article>
+
+      <article class="tcard" data-TransportType="Taxi">
+        <div class="thead"><div class="ticon">🚖</div><h3>Taxis & Ride-Hailing</h3></div>
+        <p id="TransportSummary">Official RTA taxis are metered; ride-hailing apps are common and reliable.</p>
+        <ul class="bullets">
+          <li>Card payments supported in most taxis.</li>
+          <li>Pink-roof taxis for women/children.</li>
+          <li>Apps like Careem and Uber are widely used.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="info-note">
+      <p><strong>Good to know:</strong> Fares depend on zones and distance. Use the official RTA app or station machines to check prices and plan routes.</p>
+    </div>
+  </main>
+
+  <footer><p>© 2025 Dubai Mini Travel Guide. All rights reserved.</p></footer>
+</body>
+</html>

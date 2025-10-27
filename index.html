@@ -1,36 +1,69 @@
-<!DOCTYPE html> 
-<html lang="en"> 
-<head> 
-    <meta charset="UTF-8"> 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Home - My Website</title> 
-    <link rel="stylesheet" href="style.css"> 
-</head> 
-<body> 
- 
-    <!-- Navigation Bar --> 
-    <header> 
-        <h1>My Website</h1> 
-        <nav> 
-            <ul> 
-                <li><a href="index.html">Home</a></li> 
-                <li><a href="about.html">About</a></li> 
-                <li><a href="services.html">Services</a></li> 
-                <li><a href="contact.html">Contact</a></li> 
-            </ul> 
-        </nav> 
-    </header> 
- 
-    <!-- Homepage Content --> 
-    <section> 
-        <h2>Welcome to My Website</h2> 
-        <p>This is the homepage where you introduce your site.</p> 
-    </section> 
- 
-    <!-- Footer --> 
-    <footer> 
-        <p>&copy; 2025 My Website. All Rights Reserved.</p> 
-    </footer> 
- 
-</body> 
-</html> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Dubai Mini Travel Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/logo.png" />
+</head>
+<body id="IndexPage">
+
+  <!-- Attribute: NavigationBar# -->
+  <header class="site-header">
+    <a href="index.html" class="logo-wrap" aria-label="Dubai Mini Travel Guide — Home">
+      <img src="images/logo.png" alt="Dubai Mini Travel Guide logo" />
+    </a>
+    <p class="tagline">Explore the City of Gold</p>
+  </header>
+  <nav id="NavigationBar">
+    <ul id="Links">
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="transportation.html">Transportation</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Attribute: Heading#, Body# -->
+  <main class="home-bg">
+    <section id="Heading">
+      <h2>Discover Dubai</h2>
+    </section>
+
+    <section id="Body">
+      <p>Plan your perfect day in just minutes. Visit our destinations page and find the place for you.</p>
+      <p><a class="btn-primary" href="destinations.html">Explore Destinations</a></p>
+      <div class="highlights">
+        <div class="card">
+          <h3>Transportation</h3>
+          <p>Don’t know how to get around? No worries! Visit our transportation page to get some quick tips.</p>
+          <a href="transportation.html" class="link">Plan your route →</a>
+        </div>
+        <div class="card">
+          <h3>About</h3>
+          <p>What does this guide cover, and how can you use it efficiently?</p>
+          <a href="about.html" class="link">Read more →</a>
+        </div>
+        <div class="card">
+          <h3>Feedback</h3>
+          <p>What can we do next? Tell us — it helps a ton.</p>
+          <a href="contact.html" class="link">Leave feedback →</a>
+        </div>
+      </div>
+
+      <section class="why">
+        <h3>Why Dubai?</h3>
+        <ul>
+          <li><strong>Iconic sights:</strong> Burj Khalifa, The Palm, Museum of the Future.</li>
+          <li><strong>Desert & beach:</strong> Dune adventures and shoreline sunsets.</li>
+          <li><strong>Easy transport:</strong> Clean metro, safe taxis, and walkable hubs.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer><p>© 2025 Dubai Mini Travel Guide. All rights reserved.</p></footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations | Dubai Mini Travel Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/logo.png" />
+</head>
+<body id="Destinations">
+
+  <!-- Attribute: NavigationBar# -->
+  <header class="site-header">
+    <a href="index.html" class="logo-wrap"><img src="images/logo.png" alt="Logo" /></a>
+    <p class="tagline">Explore the City of Gold</p>
+  </header>
+  <nav id="NavigationBar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="active" href="destinations.html">Destinations</a></li>
+      <li><a href="transportation.html">Transportation</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Attributes: Destination#, Name#, Category#, Overview# -->
+  <main>
+    <section><h2>Top Destinations</h2><p>Pick a vibe — skyline, culture, beach, or desert — and dive in.</p></section>
+
+    <div class="dest-grid" id="DestinationList">
+      <article class="dest-card" data-DestinationID="DOWNTOWN" data-Category="Skyline">
+        <div class="dest-img" style="background-image:url('images/downtown.jpg');"></div>
+        <div class="dest-body">
+          <h3 id="Name">Downtown Dubai</h3>
+          <p id="Overview">Burj Khalifa, Dubai Mall, fountain shows — the city’s modern heart.</p>
+          <ul class="todo">
+            <li>Go to the Top, with a view of the Burj Khalifa</li>
+            <li>Gaze upon the fountain show, every 45 minutes, at night</li>
+            <li>Visit the famous Dubai Mall Aquarium</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dest-card" data-DestinationID="CREEK" data-Category="Culture">
+        <div class="dest-img" style="background-image:url('images/old-dubai.jpg');"></div>
+        <div class="dest-body">
+          <h3 id="Name">Old Dubai & Creek</h3>
+          <p id="Overview">Souks, abra boats, and heritage lanes connecting you to classic Emirati culture.</p>
+          <ul class="todo">
+            <li>Shop at the Gold & Spice Souks</li>
+            <li>Take a traditional Abra ride across the creek</li>
+            <li>Visit the Al Fahidi Historical neighbourhood</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dest-card" data-DestinationID="PALM" data-Category="Beach">
+        <div class="dest-img" style="background-image:url('images/palm.jpg');"></div>
+        <div class="dest-body">
+          <h3 id="Name">The Palm Jumeirah</h3>
+          <p id="Overview">Iconic island, beach clubs, and sunset views along the crescent.</p>
+          <ul class="todo">
+            <li>Ride the Palm Monorail</li>
+            <li>Chill at beach clubs</li>
+            <li>Shop at the Palm Jumeirah Mall</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dest-card" data-DestinationID="DESERT" data-Category="Desert">
+        <div class="dest-img" style="background-image:url('images/desert.jpg');"></div>
+        <div class="dest-body">
+          <h3 id="Name">Desert & Dunes</h3>
+          <p id="Overview">Dune bashing, camel rides, and golden-hour photos in the sands.</p>
+          <ul class="todo">
+            <li>Go on a desert safari</li>
+            <li>Take the best sunset photos</li>
+            <li>Have dinner at a desert camp</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer><p>© 2025 Dubai Mini Travel Guide. All rights reserved.</p></footer>
+</body>
+</html>
